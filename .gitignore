@@ -1,0 +1,13 @@
+# Raw M5 data (too large for GitHub, download from Kaggle)
+calendar.csv
+sales_train_evaluation.csv
+sales_train_validation.csv
+sample_submission.csv
+sell_prices.csv
+
+# Large generated file (160 MB)
+Proceed_Data/M5_clean_daily.csv
+
+# Jupyter / Python temp files
+.ipynb_checkpoints/
+__pycache__/
